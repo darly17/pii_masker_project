@@ -1,0 +1,15 @@
+Pillow>=10.0.0
+huggingface_hub>=0.25.0
+gradio_client>=1.5.0
+# OpenAI Privacy Filter (для traciora-opf-ru-pii-v6). Ставится с GitHub:
+# pip install "opf @ git+https://github.com/openai/privacy-filter.git@f7f00ca7fb869683eb732c010299d901457f19c3"
+opf @ git+https://github.com/openai/privacy-filter.git@f7f00ca7fb869683eb732c010299d901457f19c3
+# Локальный OCR fallback на случай, если Florence-2 Space недоступен
+easyocr>=1.7.0
+# Парсинг и сохранение DOCX с форматированием
+python-docx>=1.0.0
+# torch CPU-only колесо ставить через:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+
+
